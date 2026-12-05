@@ -1,0 +1,12 @@
+# 忽略所有目录下的 target 文件夹 (Maven 编译输出)
+target/
+
+# 忽略根目录和所有子模块下的 logs 文件夹
+logs/
+
+# 忽略 IntelliJ IDEA 的配置文件 (如果你还没写的话)
+.idea/
+*.iml
+
+# 忽略系统生成文件 (如 Mac 的 .DS_Store)
+.DS_Store
